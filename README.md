@@ -2,7 +2,7 @@
 
 🇬🇧 English · [🇧🇷 Português](README.pt-BR.md)
 
-📜 **Release history: [CHANGELOG.md](CHANGELOG.md)** - one entry per auto-published LKM release, with links to each release and tag.
+📜 **Release history: [CHANGELOG.md](CHANGELOG.md)**, one entry per auto-published LKM release, with links to each release and tag.
 
 Reproducible **kernel build for the Motorola Edge 60 Neo** (`vienna`, MT6878 / Dimensity 7400)
 on GitHub Actions, straight from Motorola's GPL release.
@@ -209,7 +209,7 @@ Every **vienna** tag Motorola has released so far, newest first. `kernel-mtk` an
 
 > ⏳ `W1UIS36H.39-25-11-4-3` (Android 16), the build currently rolling out over the air (now on the device), is newer than any
 > tag above. Its sources have been requested from Motorola and this list will be updated when they are
-> published. The stock firmware for this build is already at [VD171/vienna-firmware](https://github.com/VD171/vienna-firmware) - only the
+> published. The stock firmware for this build is already at [VD171/vienna-firmware](https://github.com/VD171/vienna-firmware), and only the
 > kernel source is pending here.
 
 > 💡 Each of these is a tarball. The same sources **extracted into git**, one branch per tag, are at
