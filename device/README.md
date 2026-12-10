@@ -19,3 +19,16 @@ compiles" into "my build agrees with the device". A kernel that differs from it 
 management symbol will compile perfectly and then panic at init. That happened here, repeatedly,
 and comparing against this file is how it was ruled out. See the
 [main README](../README.md#phase-2-built-in-ksu-next-the-part-that-took-the-most-work).
+
+## Contact
+
+| Channel | Address |
+|---|---|
+| Site | https://vd171.ru |
+| Site | https://vd.priv8.ru |
+| Telegram | [@VD_Priv8](https://t.me/VD_Priv8) |
+| Channel | [@Priv8_VD](https://t.me/Priv8_VD) |
+| Discord | [@VD.Priv8](https://discord.com/users/1296831918989639721) |
+| E-mail | vd.priv8@pm.me |
+| XDA-Developers | [@VD171](https://xdaforums.com/m/vd171.4699873/) |
+| GitHub | [@VD171](https://github.com/VD171) |
