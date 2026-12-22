@@ -161,3 +161,17 @@ One entry per auto-published LKM release, most recent on top. Each entry links i
 - **33254** - 2026-09-05 11:50 UTC - ROM W1UIS36H.39-17-8 - KSU-Next `3.3.0` - [release](https://github.com/VD171/vienna-kernel-build/releases/tag/root-lkm-33254-MMI-W1UIS36H.39-17-8) - [tag](https://github.com/VD171/vienna-kernel-build/tree/root-lkm-33254-MMI-W1UIS36H.39-17-8)
 - **33253** - 2026-09-05 11:50 UTC - ROM W1UIS36H.39-17-8 - KSU-Next `3.3.0` - [release](https://github.com/VD171/vienna-kernel-build/releases/tag/root-lkm-33253-MMI-W1UIS36H.39-17-8) - [tag](https://github.com/VD171/vienna-kernel-build/tree/root-lkm-33253-MMI-W1UIS36H.39-17-8)
 - **3.3.0** - 2026-08-26 04:55 UTC - ROM W1UIS36H.39-17-8 - [release](https://github.com/VD171/vienna-kernel-build/releases/tag/root-lkm-MMI-W1UIS36H.39-17-8) - [tag](https://github.com/VD171/vienna-kernel-build/tree/root-lkm-MMI-W1UIS36H.39-17-8)
+
+## Contact
+
+| Channel | Address |
+|---|---|
+| Site | https://vd171.ru |
+| Site | https://vd.priv8.ru |
+| Site | https://vd171.github.io/VD-Modules/ |
+| Telegram | [@VD_Priv8](https://t.me/VD_Priv8) |
+| Channel | [@Priv8_VD](https://t.me/Priv8_VD) |
+| Discord | [@VD.Priv8](https://discord.com/users/1296831918989639721) |
+| E-mail | vd.priv8@pm.me |
+| XDA-Developers | [@VD171](https://xdaforums.com/m/vd171.4699873/) |
+| GitHub | [@VD171](https://github.com/VD171) |
