@@ -2,7 +2,26 @@
 
 One entry per auto-published LKM release, most recent on top. Each entry links its GitHub release and its tag. The release currently flagged latest on GitHub is marked **(current)**.
 
-- **33686** - 2026-11-27 15:00 UTC - ROM W1UIS36H.39-25-11-4-3 (current) - KSU-Next commit `2baabd609029` - [release](https://github.com/VD171/vienna-kernel-build/releases/tag/root-lkm-33686-MMI-W1UIS36H.39-25-11-4-3) - [tag](https://github.com/VD171/vienna-kernel-build/tree/root-lkm-33686-MMI-W1UIS36H.39-25-11-4-3)
+- **33767** - 2026-12-18 18:00 UTC - ROM W1UIS36H.39-25-11-4-3 (current) - KSU-Next commit `637c18ba359e` - [release](https://github.com/VD171/vienna-kernel-build/releases/tag/root-lkm-33767-MMI-W1UIS36H.39-25-11-4-3) - [tag](https://github.com/VD171/vienna-kernel-build/tree/root-lkm-33767-MMI-W1UIS36H.39-25-11-4-3)
+- **33766** - 2026-12-15 17:30 UTC - ROM W1UIS36H.39-25-11-4-3 - KSU-Next commit `27f6c02a9244` - [release](https://github.com/VD171/vienna-kernel-build/releases/tag/root-lkm-33766-MMI-W1UIS36H.39-25-11-4-3) - [tag](https://github.com/VD171/vienna-kernel-build/tree/root-lkm-33766-MMI-W1UIS36H.39-25-11-4-3)
+- **33765** - 2026-12-15 02:00 UTC - ROM W1UIS36H.39-25-11-4-3 - KSU-Next commit `9dce8be9f3e4` - [release](https://github.com/VD171/vienna-kernel-build/releases/tag/root-lkm-33765-MMI-W1UIS36H.39-25-11-4-3) - [tag](https://github.com/VD171/vienna-kernel-build/tree/root-lkm-33765-MMI-W1UIS36H.39-25-11-4-3)
+- **33764** - 2026-12-13 09:30 UTC - ROM W1UIS36H.39-25-11-4-3 - KSU-Next commit `8d5f83e6ec4e` - [release](https://github.com/VD171/vienna-kernel-build/releases/tag/root-lkm-33764-MMI-W1UIS36H.39-25-11-4-3) - [tag](https://github.com/VD171/vienna-kernel-build/tree/root-lkm-33764-MMI-W1UIS36H.39-25-11-4-3)
+- **33762** - 2026-12-11 05:30 UTC - ROM W1UIS36H.39-25-11-4-3 - KSU-Next commit `24333d04015b` - [release](https://github.com/VD171/vienna-kernel-build/releases/tag/root-lkm-33762-MMI-W1UIS36H.39-25-11-4-3) - [tag](https://github.com/VD171/vienna-kernel-build/tree/root-lkm-33762-MMI-W1UIS36H.39-25-11-4-3)
+- **33760** - 2026-12-06 14:00 UTC - ROM W1UIS36H.39-25-11-4-3 - KSU-Next commit `b810f4c6e78b` - [release](https://github.com/VD171/vienna-kernel-build/releases/tag/root-lkm-33760-MMI-W1UIS36H.39-25-11-4-3) - [tag](https://github.com/VD171/vienna-kernel-build/tree/root-lkm-33760-MMI-W1UIS36H.39-25-11-4-3)
+- **33759** - 2026-12-06 11:30 UTC - ROM W1UIS36H.39-25-11-4-3 - KSU-Next commit `1c07a8ac2b2e` - [release](https://github.com/VD171/vienna-kernel-build/releases/tag/root-lkm-33759-MMI-W1UIS36H.39-25-11-4-3) - [tag](https://github.com/VD171/vienna-kernel-build/tree/root-lkm-33759-MMI-W1UIS36H.39-25-11-4-3)
+- **33758** - 2026-12-04 21:30 UTC - ROM W1UIS36H.39-25-11-4-3 - KSU-Next commit `56518993767c` - [release](https://github.com/VD171/vienna-kernel-build/releases/tag/root-lkm-33758-MMI-W1UIS36H.39-25-11-4-3) - [tag](https://github.com/VD171/vienna-kernel-build/tree/root-lkm-33758-MMI-W1UIS36H.39-25-11-4-3)
+- **33757** - 2026-12-03 03:00 UTC - ROM W1UIS36H.39-25-11-4-3 - KSU-Next commit `4db69eacf2c1` - [release](https://github.com/VD171/vienna-kernel-build/releases/tag/root-lkm-33757-MMI-W1UIS36H.39-25-11-4-3) - [tag](https://github.com/VD171/vienna-kernel-build/tree/root-lkm-33757-MMI-W1UIS36H.39-25-11-4-3)
+- **33756** - 2026-12-02 15:00 UTC - ROM W1UIS36H.39-25-11-4-3 - KSU-Next commit `c0f28980a317` - [release](https://github.com/VD171/vienna-kernel-build/releases/tag/root-lkm-33756-MMI-W1UIS36H.39-25-11-4-3) - [tag](https://github.com/VD171/vienna-kernel-build/tree/root-lkm-33756-MMI-W1UIS36H.39-25-11-4-3)
+- **33755** - 2026-12-02 14:30 UTC - ROM W1UIS36H.39-25-11-4-3 - KSU-Next commit `9859d98e3eca` - [release](https://github.com/VD171/vienna-kernel-build/releases/tag/root-lkm-33755-MMI-W1UIS36H.39-25-11-4-3) - [tag](https://github.com/VD171/vienna-kernel-build/tree/root-lkm-33755-MMI-W1UIS36H.39-25-11-4-3)
+- **33753** - 2026-12-02 13:30 UTC - ROM W1UIS36H.39-25-11-4-3 - KSU-Next commit `079548d3db97` - [release](https://github.com/VD171/vienna-kernel-build/releases/tag/root-lkm-33753-MMI-W1UIS36H.39-25-11-4-3) - [tag](https://github.com/VD171/vienna-kernel-build/tree/root-lkm-33753-MMI-W1UIS36H.39-25-11-4-3)
+- **33355** - 2026-12-02 07:01 UTC - ROM W1UIS36H.39-25-11-4-3 - KSU-Next commit `4c706b593866` - [release](https://github.com/VD171/vienna-kernel-build/releases/tag/root-lkm-33355-MMI-W1UIS36H.39-25-11-4-3) - [tag](https://github.com/VD171/vienna-kernel-build/tree/root-lkm-33355-MMI-W1UIS36H.39-25-11-4-3)
+- **33751** - 2026-11-30 04:00 UTC - ROM W1UIS36H.39-25-11-4-3 - KSU-Next commit `86be765ee431` - [release](https://github.com/VD171/vienna-kernel-build/releases/tag/root-lkm-33751-MMI-W1UIS36H.39-25-11-4-3) - [tag](https://github.com/VD171/vienna-kernel-build/tree/root-lkm-33751-MMI-W1UIS36H.39-25-11-4-3)
+- **33749** - 2026-11-29 17:30 UTC - ROM W1UIS36H.39-25-11-4-3 - KSU-Next commit `51b64237876f` - [release](https://github.com/VD171/vienna-kernel-build/releases/tag/root-lkm-33749-MMI-W1UIS36H.39-25-11-4-3) - [tag](https://github.com/VD171/vienna-kernel-build/tree/root-lkm-33749-MMI-W1UIS36H.39-25-11-4-3)
+- **33746** - 2026-11-29 09:30 UTC - ROM W1UIS36H.39-25-11-4-3 - KSU-Next commit `bf1d3f0dd490` - [release](https://github.com/VD171/vienna-kernel-build/releases/tag/root-lkm-33746-MMI-W1UIS36H.39-25-11-4-3) - [tag](https://github.com/VD171/vienna-kernel-build/tree/root-lkm-33746-MMI-W1UIS36H.39-25-11-4-3)
+- **33730** - 2026-11-28 15:00 UTC - ROM W1UIS36H.39-25-11-4-3 - KSU-Next commit `448405a12cf4` - [release](https://github.com/VD171/vienna-kernel-build/releases/tag/root-lkm-33730-MMI-W1UIS36H.39-25-11-4-3) - [tag](https://github.com/VD171/vienna-kernel-build/tree/root-lkm-33730-MMI-W1UIS36H.39-25-11-4-3)
+- **33722** - 2026-11-28 10:30 UTC - ROM W1UIS36H.39-25-11-4-3 - KSU-Next commit `e374218a2e27` - [release](https://github.com/VD171/vienna-kernel-build/releases/tag/root-lkm-33722-MMI-W1UIS36H.39-25-11-4-3) - [tag](https://github.com/VD171/vienna-kernel-build/tree/root-lkm-33722-MMI-W1UIS36H.39-25-11-4-3)
+- **33694** - 2026-11-27 17:30 UTC - ROM W1UIS36H.39-25-11-4-3 - KSU-Next commit `8c5fcb3a172b` - [release](https://github.com/VD171/vienna-kernel-build/releases/tag/root-lkm-33694-MMI-W1UIS36H.39-25-11-4-3) - [tag](https://github.com/VD171/vienna-kernel-build/tree/root-lkm-33694-MMI-W1UIS36H.39-25-11-4-3)
+- **33686** - 2026-11-27 15:00 UTC - ROM W1UIS36H.39-25-11-4-3 - KSU-Next commit `2baabd609029` - [release](https://github.com/VD171/vienna-kernel-build/releases/tag/root-lkm-33686-MMI-W1UIS36H.39-25-11-4-3) - [tag](https://github.com/VD171/vienna-kernel-build/tree/root-lkm-33686-MMI-W1UIS36H.39-25-11-4-3)
 - **33686** - 2026-11-27 15:00 UTC - ROM W1UI36H.39-25-11-4 - KSU-Next commit `2baabd609029` - [release](https://github.com/VD171/vienna-kernel-build/releases/tag/root-lkm-33686-MMI-W1UI36H.39-25-11-4) - [tag](https://github.com/VD171/vienna-kernel-build/tree/root-lkm-33686-MMI-W1UI36H.39-25-11-4)
 - **33683** - 2026-11-27 14:00 UTC - ROM W1UIS36H.39-25-11-4-3 - KSU-Next commit `4b75e89f2a1b` - [release](https://github.com/VD171/vienna-kernel-build/releases/tag/root-lkm-33683-MMI-W1UIS36H.39-25-11-4-3) - [tag](https://github.com/VD171/vienna-kernel-build/tree/root-lkm-33683-MMI-W1UIS36H.39-25-11-4-3)
 - **33683** - 2026-11-27 14:00 UTC - ROM W1UI36H.39-25-11-4 - KSU-Next commit `4b75e89f2a1b` - [release](https://github.com/VD171/vienna-kernel-build/releases/tag/root-lkm-33683-MMI-W1UI36H.39-25-11-4) - [tag](https://github.com/VD171/vienna-kernel-build/tree/root-lkm-33683-MMI-W1UI36H.39-25-11-4)
@@ -142,3 +161,17 @@ One entry per auto-published LKM release, most recent on top. Each entry links i
 - **33254** - 2026-09-05 11:50 UTC - ROM W1UIS36H.39-17-8 - KSU-Next `3.3.0` - [release](https://github.com/VD171/vienna-kernel-build/releases/tag/root-lkm-33254-MMI-W1UIS36H.39-17-8) - [tag](https://github.com/VD171/vienna-kernel-build/tree/root-lkm-33254-MMI-W1UIS36H.39-17-8)
 - **33253** - 2026-09-05 11:50 UTC - ROM W1UIS36H.39-17-8 - KSU-Next `3.3.0` - [release](https://github.com/VD171/vienna-kernel-build/releases/tag/root-lkm-33253-MMI-W1UIS36H.39-17-8) - [tag](https://github.com/VD171/vienna-kernel-build/tree/root-lkm-33253-MMI-W1UIS36H.39-17-8)
 - **3.3.0** - 2026-08-26 04:55 UTC - ROM W1UIS36H.39-17-8 - [release](https://github.com/VD171/vienna-kernel-build/releases/tag/root-lkm-MMI-W1UIS36H.39-17-8) - [tag](https://github.com/VD171/vienna-kernel-build/tree/root-lkm-MMI-W1UIS36H.39-17-8)
+
+## Contact
+
+| Channel | Address |
+|---|---|
+| Site | https://vd171.ru |
+| Site | https://vd.priv8.ru |
+| Site | https://vd171.github.io/VD-Modules/ |
+| Telegram | [@VD_Priv8](https://t.me/VD_Priv8) |
+| Channel | [@Priv8_VD](https://t.me/Priv8_VD) |
+| Discord | [@VD.Priv8](https://discord.com/users/1296831918989639721) |
+| E-mail | vd.priv8@pm.me |
+| XDA-Developers | [@VD171](https://xdaforums.com/m/vd171.4699873/) |
+| GitHub | [@VD171](https://github.com/VD171) |
