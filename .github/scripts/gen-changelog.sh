@@ -93,9 +93,11 @@ tmp="$(mktemp)"; trap 'rm -f "$tmp"' EXIT
   # Contact banner footer: the maintainer contact chain the fleet standard requires, emitted into the
   # generated CHANGELOG (@VD_Priv8 is the Telegram, @Priv8_VD the Channel).
   printf '\n## Contact\n\n'
-  printf '| Channel | Address |\n|---|---|\n'
+  printf '| Channel | Address |\n'
+  printf '|---|---|\n'
   printf '| Site | https://vd171.ru |\n'
   printf '| Site | https://vd.priv8.ru |\n'
+  printf '| Site | https://vd171.github.io/VD-Modules/ |\n'
   printf '| Telegram | [@VD_Priv8](https://t.me/VD_Priv8) |\n'
   printf '| Channel | [@Priv8_VD](https://t.me/Priv8_VD) |\n'
   printf '| Discord | [@VD.Priv8](https://discord.com/users/1296831918989639721) |\n'
