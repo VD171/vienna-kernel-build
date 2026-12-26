@@ -21,6 +21,7 @@ same one. These are firmware facts, redistributed to help identify and work with
 |---|---|
 | Site | https://vd171.ru |
 | Site | https://vd.priv8.ru |
+| Site | https://vd171.github.io/VD-Modules/ |
 | Telegram | [@VD_Priv8](https://t.me/VD_Priv8) |
 | Channel | [@Priv8_VD](https://t.me/Priv8_VD) |
 | Discord | [@VD.Priv8](https://discord.com/users/1296831918989639721) |
