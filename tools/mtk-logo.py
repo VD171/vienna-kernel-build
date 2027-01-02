@@ -39,7 +39,7 @@ The original Portuguese notes are kept below.
 # original (folgas de 13, 7, 3, 12...). Reempacotar sem esse alinhamento gera um arquivo
 # que o parser le, mas cuja fidelidade ao que o `lk` espera nao esta provada.
 # 
-# Doc do assunto: Backups/Fedora/Claude/Docs/MotorolaEdge60Neo5G/MOTOROLA_EDGE_60_NEO.md §9.2
+# Doc do assunto: device/logo-format.md
 
 import argparse, json, pathlib, struct, sys, zlib
 
